@@ -1,0 +1,140 @@
+/* -------------------------------------
+   GLOBAL
+------------------------------------- */
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1b2a3a;
+}
+
+/* -------------------------------------
+   NAVBAR
+------------------------------------- */
+.navbar {
+    background: #0b1f3a;
+    padding: 12px 0;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+}
+
+.nav-link {
+    color: #dbe6f5 !important;
+}
+
+.nav-link.active {
+    color: #fff !important;
+    border-bottom: 2px solid #3c8dff;
+}
+
+/* -------------------------------------
+   HERO
+------------------------------------- */
+.hero-section {
+    padding: 130px 0 80px;
+    /* background: linear-gradient(135deg, #0b1f3a, #143a63); */
+    background: #0b1f3a;
+
+    color: #fff;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+/* -------------------------------------
+   SERVICE CARDS
+------------------------------------- */
+.services {
+    padding: 60px 0;
+}
+
+.service-card {
+    border: none;
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 7px 35px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+/* -------------------------------------
+   CTA
+------------------------------------- */
+.cta {
+    /* background: linear-gradient(135deg, #3c8dff, #0b1f3a); */
+    color: white;
+    background: #0b1f3a;
+
+    padding: 70px 0;
+}
+
+/* -------------------------------------
+   FOOTER (Upgraded)
+------------------------------------- */
+.footer {
+    background: #0b1f3a;
+    color: #cdd8e8;
+    padding: 60px 0 20px;
+    margin-top: 60px;
+}
+
+.footer h5,
+.footer h6 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-text {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+.footer-links {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #cdd8e8;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.footer-links a:hover {
+    color: #3c8dff;
+}
+
+.footer-socials a {
+    color: #cdd8e8;
+    font-size: 1.3rem;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #3c8dff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    margin-top: 40px;
+    border-top: 1px solid #314a6a;
+    font-size: 0.85rem;
+    opacity: 0.7;
+}

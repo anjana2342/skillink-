@@ -1,0 +1,157 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | SkillLink</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="{% static 'css/about.css' %}" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="{% url 'index' %}">SkillLink</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="{% url 'about' %}">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'whatwedo' %}">What We Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'contact' %}">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="about-hero text-center">
+    <div class="container">
+      <h1>About SkillLink</h1>
+      <p>Empowering communities by connecting local talent with those who need it.</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="our-story container text-center">
+    <h2 class="section-title">Our Story</h2>
+    <p>
+      SkillLink was born from a simple belief — <strong>skills can change lives.</strong>
+      What started as a college project transformed into a mission-driven platform
+      designed to uplift communities by connecting learners with skilled individuals.
+    </p>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="mission-vision container">
+    <div class="row text-center">
+      <div class="col-md-6">
+        <div class="card mv-card">
+          <img src="{% static 'images/mission.svg' %}" alt="Mission" class="mv-icon">
+          <h3>Our Mission</h3>
+          <p>To create an inclusive AI-powered network that connects skilled individuals with learners.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card mv-card">
+          <img src="{% static 'images/vision.svg' %}" alt="Vision" class="mv-icon">
+          <h3>Our Vision</h3>
+          <p>To become the world’s most trusted grassroots skill exchange platform.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="team">
+    <div class="container text-center">
+      <h2 class="section-title">Meet Our Team</h2>
+      <div class="row justify-content-center mt-4">
+        
+        <div class="col-md-3">
+          <div class="team-card">
+            <img src="{% static 'images/profile1.png' %}" class="team-img" alt="Founder">
+            <h5>Haripriya K V</h5>
+            <p>Founder & Project Lead</p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="team-card">
+            <img src="{% static 'images/profile2.png' %}" class="team-img" alt="Developer">
+            <h5>John Mathew</h5>
+            <p>Full Stack Developer</p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="team-card">
+            <img src="{% static 'images/profile3.png' %}" class="team-img" alt="UI/UX">
+            <h5>Aarathi Nair</h5>
+            <p>UI/UX Designer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer pt-5">
+    <div class="container">
+
+      <div class="row">
+
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-title">SkillLink</h5>
+          <p class="footer-text">
+            A government-supported platform connecting local skills, communities,
+            and opportunities across India.
+          </p>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="footer-subtitle">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="{% url 'index' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'whatwedo' %}">What We Do</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="footer-subtitle">User</h6>
+          <ul class="footer-links">
+            <li><a href="{% url 'login' %}">Login</a></li>
+            <li><a href="{% url 'register' %}">Register</a></li>
+            <li><a href="#">Help & Support</a></li>
+            <li><a href="#">Terms & Policies</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="footer-subtitle">Contact</h6>
+          <ul class="footer-links">
+            <li>Kerala, India</li>
+            <li>support@skilllink.in</li>
+            <li>+91 98765 43210</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider">
+      <p class="footer-bottom text-center">
+        © 2025 SkillLink | Supported by Ministry of MSME | All Rights Reserved
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

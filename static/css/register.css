@@ -1,0 +1,123 @@
+/* ==== GLOBAL ==== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(135deg, #0a0f1f, #1e2a47);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+  background: rgba(10, 15, 31, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 0.8rem 0;
+}
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+}
+.nav-link {
+  color: #d0d7e6 !important;
+  transition: 0.3s ease;
+}
+.nav-link:hover {
+  color: #ffffff !important;
+}
+.nav-link.active {
+  color: #4c8bff !important;
+}
+
+/* ==== REGISTER BOX ==== */
+.auth-wrapper {
+  margin-top: 100px;
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.auth-box {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  padding: 40px 35px;
+  color: white;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+  animation: fadeUp 0.7s ease;
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ==== FORM INPUTS ==== */
+.auth-box input {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 0.95rem;
+  transition: 0.2s ease;
+}
+
+.auth-box input::placeholder {
+  color: #c8d0e0;
+}
+
+.auth-box input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ==== BUTTON ==== */
+.auth-box button {
+  margin-top: 5px;
+  padding: 12px;
+  background: #4c8bff;
+  border: none;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.auth-box button:hover {
+  background: #3570db;
+}
+
+/* ==== SWITCH LINK ==== */
+.switch-link {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 0.9rem;
+  color: #d0d7e6;
+}
+.switch-link a {
+  color: #4c8bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.switch-link a:hover {
+  text-decoration: underline;
+}
+
+/* ==== ANIMATION ==== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

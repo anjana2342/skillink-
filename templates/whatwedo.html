@@ -1,0 +1,130 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What We Do | SkillLink</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="{% static 'css/whatwedo.css' %}" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="{% url 'index' %}">SkillLink</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="{% url 'about' %}">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="{% url 'whatwedo' %}">What We Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'contact' %}">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section text-center">
+    <div class="container">
+      <h1>What We Do at SkillLink</h1>
+      <p>We connect passionate learners and skilled individuals to grow communities, one skill at a time.</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services container text-center">
+    <h2 class="section-title">How We Empower You</h2>
+    <div class="row mt-5">
+      <div class="col-md-4">
+        <div class="card service-card">
+          <img src="{% static 'images/connect.svg' %}" alt="Connect" class="service-icon">
+          <h4>Connect Locally</h4>
+          <p>Find people near you with the skills you need — or share your own expertise with your neighborhood.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card service-card">
+          <img src="{% static 'images/ai.svg' %}" alt="AI Match" class="service-icon">
+          <h4>AI Skill Matching</h4>
+          <p>Our AI-powered system pairs you with the most relevant skill providers or learners, instantly.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card service-card">
+          <img src="{% static 'images/community.svg' %}" alt="Community" class="service-icon">
+          <h4>Build Communities</h4>
+          <p>Join skill-based circles and events that bring people together to collaborate and grow together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta text-center">
+    <div class="container">
+      <h2>Ready to Make an Impact?</h2>
+      <p>Join our growing network of skilled professionals and learners today.</p>
+      <a href="{% url 'register' %}" class="btn btn-primary">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Updated Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-3">
+          <h5>SkillLink</h5>
+          <p class="footer-text">
+            Empowering India’s local skill ecosystem with AI-driven access, opportunities, and growth.
+          </p>
+        </div>
+
+        <div class="col-md-3">
+          <h6>Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="{% url 'index' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About Us</a></li>
+            <li><a href="{% url 'whatwedo' %}">What We Do</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6>Support</h6>
+          <ul class="footer-links">
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6>Contact</h6>
+          <p class="footer-text">Email: support@skilllink.in</p>
+          <p class="footer-text">Phone: +91 98765 43210</p>
+          <div class="footer-socials">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        © 2025 SkillLink | Supported by Ministry of MSME | All Rights Reserved
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
